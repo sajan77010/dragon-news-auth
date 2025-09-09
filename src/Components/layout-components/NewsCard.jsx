@@ -8,6 +8,7 @@
 
 
 import { FaStar, FaRegEye, FaShareAlt } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const NewsCard = (props = {} ) => {
     const {news} = props || {};
@@ -51,9 +52,9 @@ const NewsCard = (props = {} ) => {
         Worthy News — U.S. President Joe Biden has announced nearly $3 billion
         in new U.S. military aid...
       </p>
-      <button className="mt-2 text-orange-500 text-sm font-semibold">
+      <Link to={`/news/${news_id}`} className="mt-2 text-orange-500 text-sm font-semibold">
         Read More
-      </button>
+      </Link>
 
       {/* Footer */}
       <div className="flex items-center justify-between mt-3">
